@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malaria Health App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Malaria Health App</h1>
+            <p>Your digital malaria management solution</p>
+        </header>
+
+        <main>
+            <!-- Symptom Checker Section -->
+            <section id="symptom-checker">
+                <h2>Symptom Checker</h2>
+                <form id="symptom-form">
+                    <div class="form-group">
+                        <input type="checkbox" id="fever">
+                        <label for="fever">Do you have a fever?</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="checkbox" id="chills">
+                        <label for="chills">Do you have chills?</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="checkbox" id="headaches">
+                        <label for="headaches">Do you have headaches?</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="checkbox" id="nausea">
+                        <label for="nausea">Do you have nausea?</label>
+                    </div>
+                    <button type="button" id="check-symptoms">Check Symptoms</button>
+                </form>
+                <div id="result" class="result-box"></div>
+            </section>
+
+            <!-- Health Education Section -->
+            <section id="education">
+                <h2>Malaria Prevention</h2>
+                <ul>
+                    <li>Use insecticide-treated mosquito nets</li>
+                    <li>Apply insect repellent on exposed skin</li>
+                    <li>Wear long-sleeved clothing</li>
+                    <li>Take preventive medication if traveling to endemic areas</li>
+                    <li>Eliminate standing water around your home</li>
+                    <li>Install window and door screens</li>
+                </ul>
+            </section>
+
+            <!-- Health Facilities Section -->
+            <section id="facilities">
+                <h2>Nearby Health Facilities</h2>
+                <div class="facility-card">
+                    <h3>City General Hospital</h3>
+                    <p>📍 123 Health Street, City Center</p>
+                    <p>📞 (123) 456-7890</p>
+                    <p>⏱️ Open 24/7</p>
+                    <button class="directions-btn">Get Directions</button>
+                </div>
+                <div class="facility-card">
+                    <h3>Rural Health Clinic</h3>
+                    <p>📍 45 Village Road, Rural Area</p>
+                    <p>📞 (123) 456-7891</p>
+                    <p>⏱️ Mon-Fri: 8AM-5PM</p>
+                    <button class="directions-btn">Get Directions</button>
+                </div>
+                <div class="facility-card">
+                    <h3>Community Health Center</h3>
+                    <p>📍 78 Neighborhood Ave, District 5</p>
+                    <p>📞 (123) 456-7892</p>
+                    <p>⏱️ Mon-Sat: 8AM-6PM</p>
+                    <button class="directions-btn">Get Directions</button>
+                </div>
+            </section>
+
+            <!-- Medication Reminder Section -->
+            <section id="reminders">
+                <h2>Medication Reminders</h2>
+                <form id="reminder-form">
+                    <div class="form-group">
+                        <label for="medication">Medication Name:</label>
+                        <input type="text" id="medication" placeholder="e.g., Malaria Pills">
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Reminder Time:</label>
+                        <input type="time" id="time">
+                    </div>
+                    <button type="button" id="set-reminder">Set Reminder</button>
+                </form>
+                <div id="reminder-list"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Malaria Health App. All rights reserved.</p>
+            <p>Designed to improve healthcare outcomes in malaria-endemic regions</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
